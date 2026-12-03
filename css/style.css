@@ -20,10 +20,7 @@
 
 body {
     background-color: var(--bg);
-    background-image:
-        radial-gradient(circle at 8% 10%, rgba(0, 206, 209, 0.1), transparent 30%),
-        radial-gradient(circle at 94% 88%, rgba(75, 0, 130, 0.1), transparent 36%),
-        repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.025), rgba(0, 0, 0, 0.025) 1px, transparent 1px, transparent 28px);
+    background-image: url("../images/bg_arrows.png");
     background-size: auto, auto, 100% 29px;
     color: var(--text);
     font-family: 'Zen Maru Gothic', sans-serif;
@@ -53,8 +50,6 @@ h2 {
     font-size: 0.85rem;
     font-weight: 400;
     color: var(--text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
     margin-top: 2.5rem;
     margin-bottom: 1rem;
     padding-bottom: 0.5rem;
@@ -130,5 +125,355 @@ h2::before {
 
     .pannel-wrap {
         grid-template-columns: 1fr;
+    }
+}
+
+/* Home page: keep the entry point quiet and easy to scan. */
+.home-page {
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+    color: #1d1d1f;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body.has-site-layout.home-page {
+    padding: calc(var(--header-h-desktop) + 24px) 24px 48px;
+}
+
+.home-page .site-header {
+    border-bottom: 1px solid #e5e5e5;
+    background: #ffffff;
+    backdrop-filter: none;
+}
+
+.home-page .site-brand,
+.home-page .site-nav__trigger,
+.home-page .site-btn {
+    color: #1d1d1f;
+    font-family: inherit;
+}
+
+.home-page .site-nav__trigger:hover,
+.home-page .site-nav__group:hover > .site-nav__trigger,
+.home-page .site-nav__group:focus-within > .site-nav__trigger,
+.home-page .site-nav__group.is-active > .site-nav__trigger {
+    background: #f5f5f7;
+    color: #1d1d1f;
+}
+
+.home-page .site-nav__panel {
+    border-color: #e5e5e5;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.home-page .site-nav__sublink {
+    color: #1d1d1f;
+    font-family: inherit;
+}
+
+.home-page .site-nav__sublink:hover,
+.home-page .site-nav__sublink.is-active {
+    background: #f5f5f7;
+    color: #0066cc;
+}
+
+.home-page .site-btn {
+    border-color: #d2d2d7;
+    border-radius: 6px;
+}
+
+.home-page .site-btn--primary {
+    border: 1px solid #0066cc;
+    background: #0066cc;
+    color: #ffffff;
+}
+
+.home-page .site-nav-toggle {
+    border-color: #d2d2d7;
+    background: #ffffff;
+    color: #1d1d1f;
+    font-family: inherit;
+}
+
+.home-page .site-footer {
+    position: static;
+    margin-top: 48px;
+    border-top: 1px solid #e5e5e5;
+    background: #ffffff;
+    color: #6e6e73;
+}
+
+.home-page .site-footer .footer-title,
+.home-page .footer-meta,
+.home-page .footer-meta a {
+    color: #6e6e73;
+}
+
+.home-page .site-footer .footer-title {
+    /* margin: 0 0 8px; */
+    padding: 0;
+    border: 0;
+    font-family: inherit;
+    /* font-size: 0.95rem; */
+    /* letter-spacing: 0.08em; */
+}
+
+.home-page .footer-meta {
+    border-top-color: #e5e5e5;
+}
+
+@media (max-width: 900px) {
+    .home-page .site-nav {
+        background: #ffffff;
+        border-top-color: #e5e5e5;
+        border-bottom-color: #e5e5e5;
+    }
+
+    .home-page .site-nav__group {
+        border-top-color: #e5e5e5;
+    }
+
+    .home-page .site-nav__trigger::after {
+        color: #6e6e73;
+    }
+
+    .home-page .site-nav__panel {
+        background: #fafafa;
+    }
+}
+
+.home-main {
+    width: min(100%, 880px);
+    margin: 0 auto;
+    padding: 1rem 1.2rem;
+    flex: 1;
+    background:
+    repeating-linear-gradient(
+        135deg,
+        #ffffff 0,
+        #ffffff 24px,
+        #e5e5e5 24px,
+        #e5e5e5 25px
+    );
+}
+
+.home-intro {
+    padding: 1rem 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.home-intro h1 {
+    margin: 0;
+    color: #1d1d1f;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+}
+
+.home-intro h1::before,
+.home-section h2::before {
+    content: none;
+}
+
+.home-lead {
+    margin: 16px 0 0;
+    color: #6e6e73;
+    font-size: 1rem;
+}
+
+.home-sections {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 64px;
+    padding-top: 48px;
+    align-items: start;
+}
+
+.home-section h2 {
+    margin: 0 0 12px;
+    padding: 0;
+    border: 0;
+    color: #1d1d1f;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.home-section {
+    position: relative;
+    background: transparent;
+    height: fit-content;
+    padding: 40px 0.8rem;
+}
+
+.home-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--section-color);
+    clip-path: polygon(
+        36px 0,
+        100% 0,
+        100% calc(100% - 36px),
+        calc(100% - 36px) 100%,
+        0 100%,
+        0 36px
+    );
+    z-index: 0;
+}
+
+.home-section::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--fold-color);
+
+    /* 折り目の内側に配置 */
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        0 100%
+    );
+
+    z-index: 1;
+}
+.home-section > * {
+    position: relative;
+    z-index: 1;
+}
+
+.home-section:nth-child(1) {
+    --section-color: #c9ef8a;
+    --fold-color: #00c77f;
+}
+
+.home-section:nth-child(2) {
+    --section-color: #21cef9;
+    --fold-color: #c9ef8a;
+}
+
+.home-section:nth-child(3) {
+    --section-color: #4c6cb3;
+    --fold-color: #21cef9;
+}
+
+.home-section:nth-child(3) h2 {
+    color: #fff;
+}
+
+.home-section:nth-child(4) {
+    --section-color: #00c77f;
+    --fold-color: #4c6cb3;
+}
+
+.home-section__fold-top-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--fold-color);
+    clip-path: polygon(
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+    z-index: 1;
+}
+
+.home-links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.home-links li {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 8px 14px 22px;
+    margin: 0.6rem 0;
+    border-radius: 12px;
+    background: #fffafa;
+    cursor: pointer;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.home-links li::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--fold-color);
+    transform: translateY(-50%) scale(0);
+    transition: transform 0.2s ease;
+}
+
+.home-links li:hover,
+.home-links li:focus-within {
+    background: #fafafa;
+    transform: translateX(8px) rotate(-0.5deg);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.home-links li:hover::before,
+.home-links li:focus-within::before {
+    transform: translateY(-50%) scale(1);
+}
+
+.home-links a {
+    position: relative;
+    z-index: 1;
+    color: #1a1a1a;
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+.home-links span {
+    color: #6e6e73;
+    font-size: 0.8rem;
+    text-align: right;
+}
+
+@media (max-width: 640px) {
+    body.has-site-layout.home-page {
+        padding: calc(var(--header-h-mobile) + 24px) 16px 32px;
+    }
+
+    .home-page {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .home-sections {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .home-links li {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .home-links span {
+        text-align: left;
     }
 }

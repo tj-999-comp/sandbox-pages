@@ -9,109 +9,64 @@
     <title>Sandbox pages</title>
 </head>
 
-<body class="has-site-layout" data-nav="home">
+<body class="has-site-layout home-page" data-nav="home">
     <header class="site-header" data-site-header>
         <div class="site-header__inner">
-            <a class="site-brand" href="./index.html">Portfolio Lab</a>
-            <button class="site-nav-toggle" type="button" data-nav-toggle aria-controls="global-nav" aria-expanded="false">Menu</button>
-            <nav class="site-nav" id="global-nav" data-site-nav>
-                <div class="site-nav__group" data-nav-section="games">
-                    <button class="site-nav__trigger" type="button" data-nav-trigger aria-expanded="false">Games</button>
-                    <div class="site-nav__panel" role="group" aria-label="Games links">
-                        <a class="site-nav__sublink" href="./games/trackball-controll-practice.html" data-nav-link="games">trackball-controll-practice</a>
-                        <a class="site-nav__sublink" href="./games/trackball-typing-practice.html" data-nav-link="games">trackball-typing-practice</a>
-                        <a class="site-nav__sublink" href="./games/typing-marathon.html" data-nav-link="games">typing-marathon</a>
-                    </div>
-                </div>
-                <div class="site-nav__group" data-nav-section="keyboards">
-                    <button class="site-nav__trigger" type="button" data-nav-trigger aria-expanded="false">Keyboards</button>
-                    <div class="site-nav__panel" role="group" aria-label="Keyboards links">
-                        <a class="site-nav__sublink" href="./keyboards/keychronk2.html" data-nav-link="keyboards">KeychronK2</a>
-                    </div>
-                </div>
-                <div class="site-nav__group" data-nav-section="experiments">
-                    <button class="site-nav__trigger" type="button" data-nav-trigger aria-expanded="false">Experiments</button>
-                    <div class="site-nav__panel" role="group" aria-label="Experiments links">
-                        <a class="site-nav__sublink" href="./test/test1.html" data-nav-link="experiments">Experiment Test 1</a>
-                        <a class="site-nav__sublink" href="./test/test2.html" data-nav-link="experiments">Experiment Test 2</a>
-                    </div>
-                </div>
-                <div class="site-nav__group" data-nav-section="contact">
-                    <button class="site-nav__trigger" type="button" data-nav-trigger aria-expanded="false">Contact</button>
-                    <div class="site-nav__panel" role="group" aria-label="Contact links">
-                        <a class="site-nav__sublink" href="https://github.com/tj-999-comp/sandbox-pages/issues" data-nav-link="contact">Issue Tracker</a>
-                        <a class="site-nav__sublink" href="https://github.com/tj-999-comp" data-nav-link="contact">GitHub Profile</a>
-                    </div>
-                </div>
-            </nav>
+            <a class="site-brand" href="./index.html">TJ Lab</a>
             <div class="site-actions">
-                <a class="site-btn site-btn--primary" href="./index.html#works">Worksを見る</a>
                 <a class="site-btn" href="https://github.com/tj-999-comp">GitHub</a>
             </div>
         </div>
     </header>
 
-    <main>
-    <h1>Hello, world! from tj</h1>
-    <h2>Keyboards</h2>
-    <div class="pannel-wrap">
-        <a href="./keyboards/keychronk2.html">
-            <div class="pannel">
-                <h3>keychronk2</h3>
+    <main class="home-main">
+        <header class="home-intro">
+            <h1>Sandbox pages</h1>
+            <p class="home-lead">小さな実験や制作物をまとめています。</p>
+        </header>
 
-            </div>
-        </a>
-    </div>
-    <h2 id="works">Games</h2>
-    <div class="pannel-wrap">
-        <a href="./games/trackball-typing-practice.html">
-            <div class="pannel">
-                <h3>Track-Ball Practice typing</h3>
-            </div>
-        </a>
-        <a href="./games/trackball-controll-practice.html">
-            <div class="pannel">
-                <h3>Track-Ball Practice trackball controll</h3>
-            </div>
-        </a>
-        <a href="./games/typing-marathon.html">
-            <div class="pannel">
-                <h3>Typing Marathon 120</h3>
-            </div>
-        </a>
-    </div>
-    <h2>Projects</h2>
-    <div class="pannel-wrap">
-        <a href="./projects/index.html">
-            <div class="pannel">
-                <h3>Project progress</h3>
-            </div>
-        </a>
-    </div>
-    <h2>Etc.</h2>
-    <div class="pannel-wrap">
-        <a href="./test/test1.html">
-            <div class="pannel">
-                <h3>Test1</h3>
-            </div>
-        </a>
-        <a href="./test/test2.html">
-            <div class="pannel">
-                <h3>Test2</h3>
-            </div>
-        </a>
-    </div>
+        <div class="home-sections" id="works">
+            <section class="home-section" aria-labelledby="keyboards-title">
+                <span class="home-section__fold-top-left" aria-hidden="true"></span>
+                <h2 id="keyboards-title">Keyboards</h2>
+                <ul class="home-links">
+                    <li><a href="./keyboards/keychronk2.html">Keychron K2</a><span>キーボードの記録</span></li>
+                </ul>
+            </section>
+
+            <section class="home-section" aria-labelledby="games-title">
+                <span class="home-section__fold-top-left" aria-hidden="true"></span>
+                <h2 id="games-title">Games</h2>
+                <ul class="home-links">
+                    <li><a href="./games/trackball-typing-practice.html">Track-Ball Typing Practice</a><span>タイピング練習</span></li>
+                    <li><a href="./games/trackball-controll-practice.html">Track-Ball Control Practice</a><span>トラックボール練習</span></li>
+                    <li><a href="./games/typing-marathon.html">Typing Marathon 120</a><span>タイピングゲーム</span></li>
+                </ul>
+            </section>
+
+            <section class="home-section" aria-labelledby="projects-title">
+                <span class="home-section__fold-top-left" aria-hidden="true"></span>
+                <h2 id="projects-title">Projects</h2>
+                <ul class="home-links">
+                    <li><a href="./projects/index.html">Project progress</a><span>制作プロジェクト</span></li>
+                </ul>
+            </section>
+
+            <section class="home-section" aria-labelledby="etc-title">
+                <span class="home-section__fold-top-left" aria-hidden="true"></span>
+                <h2 id="etc-title">Etc.</h2>
+                <ul class="home-links">
+                    <li><a href="./test/test1.html">Test 1</a><span>実験ページ</span></li>
+                    <li><a href="./test/test2.html">Test 2</a><span>実験ページ</span></li>
+                </ul>
+            </section>
+        </div>
     </main>
 
     <footer class="site-footer">
         <div class="site-footer__inner">
-            <div class="footer-grid footer-grid--compact">
-                <section>
-                    <h2 class="footer-title">Portfolio Lab</h2>
-                </section>
-            </div>
             <div class="footer-meta">
-                <span>Copyright (c) <span data-year></span> Portfolio Lab</span>
+                <span>Copyright (c) <span data-year></span> TJ Lab</span>
                 <span><a href="https://github.com/tj-999-comp">GitHub</a> / <a href="https://github.com/tj-999-comp/sandbox-pages/issues">Issue Tracker</a></span>
             </div>
         </div>
