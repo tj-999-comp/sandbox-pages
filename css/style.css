@@ -454,7 +454,7 @@ body.has-site-layout.home-page {
 
 @media (max-width: 640px) {
     body.has-site-layout.home-page {
-        padding: calc(var(--header-h-mobile) + 24px) 16px 32px 0;
+        padding: calc(var(--header-h-mobile) + 24px) 16px 0;
     }
 
     .home-page {
