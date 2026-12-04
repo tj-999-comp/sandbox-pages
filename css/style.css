@@ -138,7 +138,7 @@ h2::before {
 }
 
 body.has-site-layout.home-page {
-    padding: calc(var(--header-h-desktop) + 24px) 24px 48px;
+    padding: calc(var(--header-h-desktop) + 24px) 24px 0;
 }
 
 .home-page .site-header {
@@ -454,7 +454,7 @@ body.has-site-layout.home-page {
 
 @media (max-width: 640px) {
     body.has-site-layout.home-page {
-        padding: calc(var(--header-h-mobile) + 24px) 16px 32px;
+        padding: calc(var(--header-h-mobile) + 24px) 16px 0;
     }
 
     .home-page {
